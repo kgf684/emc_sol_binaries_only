@@ -1,0 +1,2 @@
+# emc_sol_binaries_only
+BinariesforStageNowinstall 
